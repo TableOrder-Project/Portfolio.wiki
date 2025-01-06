@@ -31,4 +31,6 @@
 
    이유 : 한 사람이 여러 매장을 가질 수 있기에 이렇게 설정함
 
+![image](https://github.com/user-attachments/assets/56d2560e-2e49-4cc8-8c9f-0b5a71a4577d)
+
 
