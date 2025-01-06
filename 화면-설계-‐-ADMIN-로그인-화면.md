@@ -21,3 +21,14 @@
 - 보안 강화
 
    로그아웃 시 쿠키 만료 처리 및 토큰 검증 실패 시 접근 차단
+
+!관리자 로그인
+![관리자 로그인](https://github.com/user-attachments/assets/04a583eb-be1d-44fa-ab98-4c07221258b9)
+
+!사장님 로그인
+![고객(사장님) 로그인](https://github.com/user-attachments/assets/bf791b41-6677-40e7-95fb-cddd42a24289)
+- 로그인후 매장 선택은 여러개 사용가능 (End Point 서로 다르게 설정)
+
+   이유 : 한 사람이 여러 매장을 가질 수 있기에 이렇게 설정함
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/23b99716-00f7-4fea-9f13-895b51cc363f/4a72fe0b-9196-4b1d-ae61-26748294b36e/image.png)
+
