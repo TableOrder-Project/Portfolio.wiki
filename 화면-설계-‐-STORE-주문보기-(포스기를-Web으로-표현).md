@@ -23,23 +23,26 @@
 ---
 
 **Kotlin**
-``private fun sendOrder(order: Order) {``
 
-     ``val orderData = mapOf(``
+`useEffect(() => {`
 
-         ``" action " to " newOrder ",``
+     `const client = connectMqtt();`
 
-         ``" orderId " to " order.id ",``
+     `client.subscribe('/b~~~/c~~~/orders');`
 
-         ``" table " to " order.table ",``
 
-         ``" items " to " order.items ", ``
 
-   ``)``
+     `client.on('message' , (message) => {`
 
-   ``mqttClient.publish("b~~~/c~~~/orders" , orderdata)``
+             `if (message.action === ' newOrder ' ) { `
 
-``}``
+                   `processNewOrder(message); `
+
+         `}`
+
+   `});`
+
+`}, [ ]);`
 
 **React**
 `useEffect(() => {`
