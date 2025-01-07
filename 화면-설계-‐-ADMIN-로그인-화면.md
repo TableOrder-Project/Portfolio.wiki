@@ -1,4 +1,4 @@
-# 담당 : 로그인 권한 - 핵심 보안 기능
+# 담당 : 로그인 권한 - 핵심 보안 기능 Spring Boot
 
 - Spring Security & JWT
 
