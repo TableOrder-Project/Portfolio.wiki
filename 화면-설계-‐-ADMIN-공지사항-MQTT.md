@@ -2,7 +2,12 @@
 
 - Service 사용 
   특정 공지사항 조회 메소드 수정이나 삭제 작업 전 해당 ID의 공지사항이 실제로 존재하는지 검토
+
   **※MQTT Mosquitto 사용 - QOS1 메세지 최소 1회 이상 전달, 가장 적은 메세지 양**
+
+- Authorization String authHeader를 통해 관리자가 직접 수정 및 삭제를 할 수 있게 구성 
+
+- End-Point가 /notice/list.do로 공지 및 점검 내용을 확인할 수 있도록 리스트 구성 
 
 - Troubleshooting
   MQTT 2개중 하나가 다른 곳을 전달하고 있지만 그 부분은 사용하지 않음 / 공지 전달용 
