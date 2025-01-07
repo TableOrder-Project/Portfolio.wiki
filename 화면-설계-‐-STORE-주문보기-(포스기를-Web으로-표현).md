@@ -11,6 +11,9 @@
 
 ### **Please Click The Link** - **https://youtu.be/BYwgC0jOrKk**
 
+- 주문이 들어오면 이렇게 표시
+![주문보기 MQTT](https://github.com/user-attachments/assets/7df97213-75ae-402c-b2fe-a667568e80a3)
+
 
  # 주문시 이렇게 전달
 
