@@ -7,4 +7,11 @@
 - Troubleshooting
   MQTT 2개중 하나가 다른 곳을 전달하고 있지만 그 부분은 사용하지 않음 / 공지 전달용 
 
+**관리자 공지사항 작성**
 ![공지사항 MQTT 재수정](https://github.com/user-attachments/assets/5b290b49-d250-49bd-8662-70edb9ad7655)
+![image](https://github.com/user-attachments/assets/6a6d4f35-abe0-4fb3-8fd6-bb952a3acd67)
+
+---
+
+![image](https://github.com/user-attachments/assets/3bfcbfcc-5e13-42ee-83b4-ae45ddd5e99b)
+**공지사항 CRUD 및 수정・삭제 시 사장님 화면에도 즉시 반영**
