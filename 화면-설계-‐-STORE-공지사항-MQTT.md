@@ -1,6 +1,8 @@
 # 담당 : 사장용 공지 페이지 CRUD Spring Boot , React , 실시간 MQTT
 
-- End Point insert.do로 사장용 공지사항은 관리자가 공지 및 점검을 발행하면 확인말 할 수 있도록 ReadOnly로 구현 (시연 영상 참고)
+- End Point insert.do로 사장용 공지사항은 관리자가 공지 및 점검을 발행하면 확인말 할 수 있도록 ReadOnly로 구현 
+
+  (시연 영상 참고)
 
   (list,update,delete등 Mapping JPA 사용 )
 
