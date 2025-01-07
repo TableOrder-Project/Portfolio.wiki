@@ -19,3 +19,45 @@
  # 주문시 이렇게 전달
 
 ![image](https://github.com/user-attachments/assets/b077ab82-f673-4de1-b8ff-262888833629)
+
+---
+
+**Kotlin**
+`private fun sendOrder(order: Order) {`
+
+     `val orderData = mapOf(`
+
+         `" action " to " newOrder ",`
+
+         `" orderId " to " order.id ",`
+
+         `" table " to " order.table ",`
+
+         `" items " to " order.items ", `
+
+   `)`
+
+   `mqttClient.publish("b~~~/c~~~/orders" , orderdata)`
+
+`}`
+
+**React**
+`useEffect(() => {`
+
+     `const client = connectMqtt();`
+
+     `client.subscribe('/b~~~/c~~~/orders');`
+
+
+
+     `client.on('message' , (message) => {`
+
+             `if (message.action === ' newOrder ' ) { `
+
+                   `processNewOrder(message); `
+
+         `}`
+
+   `});`
+
+`}, [ ]);`
