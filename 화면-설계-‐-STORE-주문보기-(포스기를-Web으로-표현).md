@@ -22,7 +22,7 @@
 
 ---
 
-**Kotlin**
+**React**
 
 ```javascript
 useEffect(() => {
@@ -38,7 +38,7 @@ useEffect(() => {
 }, []);
 ```
 
-**React**
+**Kotlin**
 `useEffect(() => {`
 
      `const client = connectMqtt();`
