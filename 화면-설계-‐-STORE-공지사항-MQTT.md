@@ -4,7 +4,12 @@
 
   (시연 영상 참고) (list,update,delete등 Mapping JPA 사용 )
 
-  Mosquitto 사용 - QOS1 메세지 최소 1회 이상 전달, 가장 적은 메세지 양
+- Page Nation
+- Date Formatting
+- Error Handling
+- 반응형 UI
+
+  ※Mosquitto 사용 - QOS1 메세지 최소 1회 이상 전달, 가장 적은 메세지 양
  
 
 ![image](https://github.com/user-attachments/assets/c55b1f61-7ac5-4180-92ea-378f26d48d6c)
