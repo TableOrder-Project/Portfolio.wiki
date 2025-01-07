@@ -12,6 +12,6 @@
 ### **Please Click The Link** - **https://youtu.be/BYwgC0jOrKk**
 
 
- 주문시
+ # 주문시 이렇게 전달
 
 ![image](https://github.com/user-attachments/assets/b077ab82-f673-4de1-b8ff-262888833629)
