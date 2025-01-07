@@ -13,9 +13,4 @@
 
   ※Mosquitto 사용 - QOS1 메세지 최소 1회 이상 전달, 가장 적은 메세지 양
 
---- 
-
-- 사장은 공지 작성 불가
- 
-
 ![image](https://github.com/user-attachments/assets/c55b1f61-7ac5-4180-92ea-378f26d48d6c)
