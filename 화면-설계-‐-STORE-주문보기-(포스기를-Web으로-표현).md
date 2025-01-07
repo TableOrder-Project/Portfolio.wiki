@@ -23,26 +23,26 @@
 ---
 
 **Kotlin**
+`useEffect(() => {
 
-`useEffect(() => {`
+     const client = connectMqtt();
 
-     `const client = connectMqtt();`
-
-     `client.subscribe('/b~~~/c~~~/orders');`
-
+     client.subscribe('/b~~~/c~~~/orders');
 
 
-     `client.on('message' , (message) => {`
 
-             `if (message.action === ' newOrder ' ) { `
+     client.on('message' , (message) => {
 
-                   `processNewOrder(message); `
+             if (message.action === ' newOrder ' ) { 
 
-         `}`
+                   processNewOrder(message); 
 
-   `});`
+         }
 
-`}, [ ]);`
+   });
+
+}, [ ]);`
+
 
 **React**
 `useEffect(() => {`
