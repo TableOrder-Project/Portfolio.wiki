@@ -14,4 +14,5 @@
 ---
 
 ![image](https://github.com/user-attachments/assets/3bfcbfcc-5e13-42ee-83b4-ae45ddd5e99b)
+
 **공지사항 CRUD 및 수정・삭제 시 사장님 화면에도 즉시 반영**
