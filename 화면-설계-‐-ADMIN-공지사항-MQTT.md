@@ -1,4 +1,4 @@
-# 담당 : 관리자 공지 페이지 CRUD Spring Boot , React , 실시간 MQTT 
+# 담당 : 관리자 공지사항 페이지 CRUD Spring Boot , React , 실시간 MQTT 
 
 - Service 사용 
   특정 공지사항 조회 메소드 수정이나 삭제 작업 전 해당 ID의 공지사항이 실제로 존재하는지 검토
