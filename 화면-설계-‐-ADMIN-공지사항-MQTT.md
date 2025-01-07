@@ -1,14 +1,14 @@
 # 담당 : 관리자 공지사항 페이지 CRUD Spring Boot , React , 실시간 MQTT 
 
-- 
-
---- Notice 
+# Notice 
 - 공지 생성 createNotice()
 - 공지 조회 fetchNotices()
 - 공지 수정 updateNotice()
 - 공지 삭제 deleteNotice()
 
-  **※MQTT Mosquitto 사용 - QOS1 메세지 최소 1회 이상 전달, 가장 적은 메세지 양**
+**※MQTT Mosquitto 사용 - QOS1 메세지 최소 1회 이상 전달, 가장 적은 메세지 양**
+
+---
 
 - Service 사용 
   특정 공지사항 조회 메소드 수정이나 삭제 작업 전 해당 ID의 공지사항이 실제로 존재하는지 검토
