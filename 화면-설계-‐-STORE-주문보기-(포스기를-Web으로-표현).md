@@ -39,22 +39,15 @@ useEffect(() => {
 ```
 
 **Kotlin**
-`useEffect(() => {`
-
-     `const client = connectMqtt();`
-
-     `client.subscribe('/b~~~/c~~~/orders');`
-
-
-
-     `client.on('message' , (message) => {`
-
-             `if (message.action === ' newOrder ' ) { `
-
-                   `processNewOrder(message); `
-
-         `}`
-
-   `});`
-
-`}, [ ]);`
+```kotlin
+private fun sendOrder(order: Order) {
+    val orderData = mapOf(
+        "action" to "newOrder",
+        "orderId" to order.id,
+        "table" to order.table,
+        "items" to order.items
+    )
+    
+    mqttClient.publish("b~~~/c~~~/orders", orderData)
+}
+```
