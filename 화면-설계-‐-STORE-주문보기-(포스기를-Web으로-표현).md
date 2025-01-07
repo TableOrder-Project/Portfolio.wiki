@@ -51,6 +51,8 @@ private fun sendOrder(order: Order) {
     mqttClient.publish("b~~~/c~~~/orders", orderData)
 }
 ```
+---
 
 - 결과 Postman
+
 ![image](https://github.com/user-attachments/assets/88f772ea-4bdf-41fd-8591-569576172f2f)
