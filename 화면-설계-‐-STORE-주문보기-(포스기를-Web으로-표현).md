@@ -24,26 +24,19 @@
 
 **Kotlin**
 
-`useEffect(() => {
-
-     const client = connectMqtt();
-
-     client.subscribe('/b~~~/c~~~/orders');
-
-
-
-     client.on('message' , (message) => {
-
-             if (message.action === ' newOrder ' ) { 
-
-                   processNewOrder(message); 
-
-         }
-
-   });
-
-}, [ ]);`
-
+```javascript
+useEffect(() => {
+  const client = connectMqtt();
+  
+  client.subscribe('/b~~/c~~/orders');
+  
+  client.on('message', (message) => {
+    if (message.action === 'newOrder') {
+      processNewOrder(message);
+    }
+  });
+}, []);
+```
 
 **React**
 `useEffect(() => {`
