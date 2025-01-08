@@ -1,5 +1,7 @@
 # 담당 Android Kotlin에서 React로 실시간 MQTT
 
+![image](https://github.com/user-attachments/assets/06ccedd6-6fdd-4ca3-976c-a6501ea6b089)
+
 # Please Click The Link - https://www.youtube.com/watch?v=n2JuFzkGT9Y
 
 
