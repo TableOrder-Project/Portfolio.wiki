@@ -4,4 +4,4 @@
 - Handler와 Looper를 활용한 Main Thread UI Update
 - LiveData를 활용한 메뉴 상태 관리와 품절 처리
 
-  ※Mosquitto 사용 - QOS1 메세지 최소 1회 이상 전달, 가장 적은 메세지 양
+※Mosquitto 사용 - QOS1 메세지 최소 1회 이상 전달, 가장 적은 메세지 양
