@@ -1,4 +1,5 @@
 # 실시간 MQTT를 사용하기 위한 Amazon EC2 Server 구축
+# 담당 : Ubuntu를 이용한 서버통신
 
 - Instance Type : t3.micro
 
