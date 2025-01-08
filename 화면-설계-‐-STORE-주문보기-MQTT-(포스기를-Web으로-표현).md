@@ -57,9 +57,3 @@ private fun sendOrder(order: Order) {
 
 ![image](https://github.com/user-attachments/assets/88f772ea-4bdf-41fd-8591-569576172f2f)
 
-# Troubleshooting 
-
-![image](https://github.com/user-attachments/assets/ce6a95e7-08f0-40bb-8b50-de185a1df0cf)
-
-프로젝트 진행중 React에서 Android로 메뉴 품절 처리 데이터를 전송하는 과정에서 Handler/Looper 사용할때 JSON 파싱 문제가 발생했고
-데이터 처리 시 Entity 간 양방향 관계로 인한 순환 참조 문제로 이 문제 해결
