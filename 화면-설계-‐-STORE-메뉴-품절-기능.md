@@ -19,4 +19,5 @@
 
 - 품절 기능 프로젝트 진행 중 React에서 Android로 메뉴 품절 처리 데이터를 전송하는 과정에서 Handler/Looper 사용할때 JSON 파싱 문제가 발생했고
   데이터 처리 시 Entity 간 양방향 관계로 인한 순환 참조 문제로 이 문제 해결을 위해 Menu Entity에 @JsonIgnore 을 직렬화하여 과정의 순환 참조를 방지함
+- Okttp3를 사용해 디버깅하며 어디가 문제인지 해결할 수 있었음
 
