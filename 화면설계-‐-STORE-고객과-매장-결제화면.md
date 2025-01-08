@@ -11,3 +11,5 @@
 
 - 조회기간
   한달이 지난 결제 내역 삭제 처리
+
+![image](https://github.com/user-attachments/assets/53d4fcf4-bc56-4983-bc2a-9e351da99883)
