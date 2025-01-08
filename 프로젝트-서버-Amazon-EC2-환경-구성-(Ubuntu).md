@@ -1,4 +1,4 @@
-# 실시간 MQTT를 사용하기 위한 Amazon EC2 Server 구축 및 설정
+# 실시간 MQTT를 사용하기 위한 Amazon EC2 Server 구축
 
 - Instance Type : t3.micro
 
