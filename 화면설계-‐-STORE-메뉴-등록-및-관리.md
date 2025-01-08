@@ -1,4 +1,4 @@
-- 메뉴 등록 , 메뉴 수정후
+- 메뉴 등록 , 수정 , 삭제후
 
 ![image](https://github.com/user-attachments/assets/7d8ce97a-fba0-403c-bce4-25544f79b518)
   
