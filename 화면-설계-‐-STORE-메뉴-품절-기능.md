@@ -1,6 +1,6 @@
 # 담당 Android Kotlin에서 React로 실시간 MQTT
 
-# Please Click The Link - 
+# Please Click The Link - https://www.youtube.com/watch?v=n2JuFzkGT9Y
 
 
 - 메뉴 중 재료 소진 시 사장님이 Web에서 품절 설정 가능
