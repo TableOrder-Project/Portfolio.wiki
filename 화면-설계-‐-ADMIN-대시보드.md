@@ -1,4 +1,4 @@
-- 고객의 게약일, 이용료 , 계약 상태를 관리할 수 있게 CRUD (Update) 구현
+- 고객의 계약일, 이용료 , 계약 상태를 관리할 수 있게 CRUD (Update) 구현
 
 ![리대시보드](https://github.com/user-attachments/assets/0dde8d74-e7da-4bd7-8ed6-ad12c99748a2)
 
